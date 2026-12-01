@@ -1,0 +1,106 @@
+.carousel-container {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  height: 450px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #f8f9fa;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 20px 20px 115px 20px;
+  transition: transform 0.4s ease-in-out;
+}
+
+.carousel-caption-custom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+  color: #ffffff;
+  padding: 35px 24px 16px;
+  text-align: left;
+}
+
+.carousel-caption-custom h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.carousel-caption-custom p {
+  margin: 0 0 6px 0;
+  font-size: 0.95rem;
+  color: #e0e0e0;
+}
+
+.carousel-caption-custom span {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+  z-index: 10;
+}
+
+.carousel-control:hover {
+  background-color: rgba(0, 0, 0, 0.85);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.carousel-control.previous {
+  left: 16px;
+}
+
+.carousel-control.next {
+  right: 16px;
+}
+
+.carousel-indicators-custom {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background-color: #ced4da;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.indicator.active {
+  background-color: #0d6efd;
+  width: 28px;
+  border-radius: 6px;
+}
